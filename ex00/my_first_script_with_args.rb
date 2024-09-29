@@ -1,3 +1,3 @@
-def format_arguments(*args)
-    ARGV.join("\n") + "\n"
-  end
+ARGV.each do |arg|
+    puts arg
+end
